@@ -1,0 +1,80 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}PawPrint - Home{% endblock %}
+
+{% block body %}
+    <div style="min-height: 100vh; background: linear-gradient(135deg, #fffdf8, #f5e9d5); padding: 40px; font-family: Arial, sans-serif;">
+
+        <!-- Logo -->
+        <div style="text-align: center; margin-bottom: 20px;">
+            <img src="{{ asset('images/Logo.png') }}" alt="PawPrint Logo" style="width: 150px; height: auto;">
+        </div>
+
+        <!-- Hero / Motto -->
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h1 style="font-size: 3.2rem; color: #000; text-shadow: 2px 2px #8C6B2F;">
+                🐾 PawPrint 🐾
+            </h1>
+            <h2 style="font-size: 1.6rem; color: #8C6B2F; font-style: italic; margin-top: 10px;">
+                “Every pet deserves love, comfort, and total attention.”
+            </h2>
+        </div>
+
+        <!-- About Us -->
+        <div style="max-width: 850px; margin: 0 auto 60px; text-align: center; background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+            <p style="font-size: 1.2rem; color: #333; line-height: 1.6;">
+                At <span style="color:#8C6B2F; font-weight:bold;">PawPrint</span>, we believe pets are family. 
+                We provide a loving, secure, and professional environment where pets can 
+                play, learn, recover, and feel at home. From daycare and boarding 
+                to grooming, spa, and medical services — PawPrint is your trusted partner in complete pet care.
+            </p>
+        </div>
+
+        <!-- Services -->
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 style="color: #000; margin-bottom: 20px;">Our Services</h2>
+            <ul style="list-style: none; padding: 0; font-size: 1.1rem; color: #333; display: inline-block; text-align: left;">
+                <li>🐶 Pet Daycare</li>
+                <li>🛏️ Boarding</li>
+                <li>🎓 Training</li>
+                <li>🧼 Grooming & Spa</li>
+                <li>🩺 Medical & Clinic Care</li>
+            </ul>
+        </div>
+
+        <!-- Gallery -->
+        <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 60px;">
+            <img src="{{ asset('images/pets.jpg') }}" alt="Pets" style="width:220px; border-radius:15px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: transform 0.3s;">
+            <img src="{{ asset('images/Petsss.jpg') }}" alt="Petsss" style="width:220px; border-radius:15px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: transform 0.3s;">
+            <img src="{{ asset('images/Pic1.jpg') }}" alt="Pic1" style="width:220px; border-radius:15px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: transform 0.3s;">
+            <img src="{{ asset('images/Pic2.png') }}" alt="Pic2" style="width:220px; border-radius:15px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: transform 0.3s;">
+        </div>
+
+        <!-- Videos -->
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 style="color: #000; margin-bottom: 20px;">🎥 Meet Our Happy Pets 🎥</h2>
+
+            <video controls autoplay muted loop style="width: 500px; max-width: 100%; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); margin: 10px;">
+                <source src="{{ asset('videos/Cute.mp4') }}" type="video/mp4">
+            </video>
+
+             <video controls autoplay muted loop style="width: 500px; max-width: 100%; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); margin: 10px;">
+                <source src="{{ asset('videos/Cute2.mp4') }}" type="video/mp4">
+            </video>
+
+             <video controls autoplay muted loop style="width: 500px; max-width: 100%; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); margin: 10px;">
+                <source src="{{ asset('videos/Cute3.mp4') }}" type="video/mp4">
+            </video>
+
+        </div>
+
+        <!-- Contact -->
+        <div style="text-align: center; padding: 30px; background: #fff; border-radius: 15px; max-width: 650px; margin: auto; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+            <h2 style="color: #8C6B2F;">Get in Touch With Us</h2>
+            <p style="color: #333;">📍 Mag-abo, Amlan, Negros Oriental</p>
+            <p style="color: #333;">📞 09267590085</p>
+            <p style="color: #333;">✉️ info@pawprint.com</p>
+        </div>
+
+    </div>
+{% endblock %}
